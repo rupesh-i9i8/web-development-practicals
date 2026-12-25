@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="intro">
+      <p class="eyebrow">Project · 04</p>
+      <h1>Everyday Calculator</h1>
+      <p>A familiar phone keypad for quick arithmetic. Tap the keys or type directly into either number field.</p>
+      <p class="hint">Keyboard supported · Enter to calculate · Esc to clear</p>
+    </header>
+    <section class="phone" aria-label="Calculator">
+      <div class="screen">
+        <div class="screen-top"><span>Calculator</span><span class="indicator">● Ready</span></div>
+        <div class="expression" id="expression">Enter a number</div>
+        <output id="result" aria-live="polite">0</output>
+        <div class="operands">
+          <label>First number<input id="first" type="text" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+          <label>Second number<input id="second" type="text" inputmode="decimal" placeholder="0" autocomplete="off"></label>
+        </div>
+      </div>
+      <div class="keypad" aria-label="Calculator keypad">
+        <button class="utility" data-key="clear" aria-label="All clear">AC</button>
+        <button class="utility" data-key="sign" aria-label="Change sign">+/−</button>
+        <button class="utility" data-key="percent" aria-label="Percent">%</button>
+        <button class="operator" data-key="÷" aria-label="Divide">÷</button>
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button class="operator" data-key="×" aria-label="Multiply">×</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button class="operator" data-key="−" aria-label="Subtract">−</button>
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button class="operator" data-key="+" aria-label="Add">+</button>
+        <button class="zero" data-key="0">0</button><button data-key=".">.</button>
+        <button class="equals" data-key="=" aria-label="Equals">=</button>
+      </div>
+      <button class="backspace" data-key="backspace">⌫ &nbsp; Delete last digit</button>
+    </section>
+  </main>
+  <a class="portfolio-return" href="../portfolio/index.html#projects">← Back to portfolio projects</a>
+</body>
+</html>
