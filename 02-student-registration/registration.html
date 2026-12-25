@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; color: #23344d; background: #eef2f8; line-height: 1.5; }
+    main { max-width: 760px; margin: 32px auto; padding: 28px; background: white; border-radius: 16px; }
+    h1, h2 { color: #254f83; }
+    label, legend { font-weight: 600; }
+    .field { margin: 14px 0; }
+    .field > label { display: block; margin-bottom: 5px; }
+    input:not([type=radio]), select { width: 100%; padding: 10px; border: 1px solid #a5b6cb; border-radius: 6px; font: inherit; }
+    fieldset { border: 1px solid #a5b6cb; border-radius: 6px; }
+    fieldset label { margin-right: 12px; font-weight: 400; }
+    button { background: #254f83; color: white; padding: 10px 22px; border: 0; border-radius: 6px; font: inherit; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; border: 1px solid #c5d2e1; padding: 10px; }
+    th { background: #e0eaf6; }
+    @media (max-width: 800px) { main { margin: 12px; padding: 18px; } }
+  </style>
+  <style>
+.portfolio-return { display: block; width: fit-content; margin: 20px auto; padding: 9px 15px; border: 1px solid #71869a; border-radius: 8px; color: #254f83; background: #fff; font: 600 .9rem/1.4 system-ui, sans-serif; text-decoration: none; }
+.portfolio-return:hover { text-decoration: underline; }
+.portfolio-return:focus-visible { outline: 3px solid #3976bd; outline-offset: 3px; }
+  </style>
+<style> .social-icon { width: 17px; height: 17px; vertical-align: middle; } </style>
+</head>
+<body>
+  <main>
+    <h1>Student Registration</h1>
+    <form id="registration-form">
+      <div class="field"><label for="name">Full name</label><input id="name" name="name" required></div>
+      <div class="field"><label for="email"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg> Email</label><input id="email" name="email" type="email" required></div>
+      <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required></div>
+      <div class="field"><label for="erp">ERP number</label><input id="erp" name="erp" type="text" maxlength="30" required></div>
+      <div class="field"><label for="dob">Date of birth</label><input id="dob" name="dob" type="date" required></div>
+      <fieldset><legend>Gender</legend>
+        <label><input type="radio" name="gender" value="Female" required> Female</label>
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </fieldset>
+      <div class="field"><label for="course">Course</label>
+        <select id="course" name="course" required>
+          <option value="">Select a course</option><option>B.Tech Computer Science</option><option>BCA</option><option>B.Sc. Computer Science</option><option>B.Com</option>
+        </select>
+      </div>
+      <button type="submit">Submit</button>
+      <p id="confirmation" role="status"></p>
+    </form>
+    <section>
+      <h2>Student List</h2>
+      <table>
+        <thead><tr><th scope="col">Name</th><th scope="col">ERP number</th><th scope="col">Course</th></tr></thead>
+        <tbody id="student-rows">
+          <tr><td>Asha Sharma</td><td>RU-26-54165</td><td>BCA</td></tr>
+          <tr><td>Rohan Verma</td><td>RU-25-65143</td><td>B.Sc. Computer Science</td></tr>
+          <tr><td>Meera Patel</td><td>RU-26-21563</td><td>B.Com</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+  <a class="portfolio-return" href="../portfolio/index.html#projects">← Back to portfolio projects</a>
+</body>
+</html>
+
+
